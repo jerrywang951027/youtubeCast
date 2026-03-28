@@ -1,0 +1,21 @@
+{
+  "name": "youtube-cast",
+  "owner": {
+    "name": "Jin Wang"
+  },
+  "metadata": {
+    "description": "Search YouTube and cast videos directly to Chromecast devices on your local network",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "youtube-cast",
+      "description": "Search YouTube for a video and cast it to a Chromecast device automatically",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/youtube-cast"
+      ]
+    }
+  ]
+}

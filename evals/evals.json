@@ -1,0 +1,23 @@
+{
+  "skill_name": "youtube-cast",
+  "evals": [
+    {
+      "id": 0,
+      "prompt": "Cast Bohemian Rhapsody by Queen to my Chromecast",
+      "expected_output": "Installs catt if needed, searches YouTube for Bohemian Rhapsody by Queen, discovers Chromecast devices on the network, casts the top result, and confirms what is playing and on which device.",
+      "files": []
+    },
+    {
+      "id": 1,
+      "prompt": "Play the latest Fireship video on the living room TV",
+      "expected_output": "Searches YouTube for latest Fireship video, discovers Chromecast devices, matches 'living room TV' to a discovered device name, casts the video, and confirms.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Put some lo-fi study music on the TV",
+      "expected_output": "Searches YouTube for lo-fi study music, discovers Chromecast devices, uses the first device found (no device specified by user), casts the video, and confirms.",
+      "files": []
+    }
+  ]
+}

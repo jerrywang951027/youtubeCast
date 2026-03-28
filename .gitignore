@@ -1,0 +1,4 @@
+youtube-cast-workspace/
+/youtube-cast/
+__pycache__/
+*.pyc
